@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+data/
+runs/
+*.pt
+*.npz
+*.zip
+.ruff_cache/
+.DS_Store
