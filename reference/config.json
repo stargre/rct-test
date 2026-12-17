@@ -1,0 +1,20 @@
+{
+  "seeds": [
+    42,
+    1024,
+    2026
+  ],
+  "epochs": 30,
+  "device": "cpu",
+  "frames": 16,
+  "fixture": false,
+  "torch": "2.16.0+cpu",
+  "numpy": "2.3.5",
+  "counts": {
+    "fit": 810,
+    "seen": 198,
+    "validation_unseen_matched": 60,
+    "test_unseen_matched": 54,
+    "test_unseen_related": 48
+  }
+}
